@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-custom-project3
+  annotations:
+    github.com/project-slug: djanicko-test-org/my-test-repo-3
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/createdAt: 1/9/2026, 3:31:07 PM
+    custom.io/annotation: my-custom-annotation
+    custom.io/other: value
+    backstage.io/template-version: 0.0.1
+  labels:
+    custom: my-custom-label
+    other: test-label
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/rhdh-team
+  scaffoldedFrom: template:default/create-react-app-template-with-timestamp-entityref
